@@ -63,7 +63,7 @@ Chapters: none done. `git log --oneline` and `notes/chNN.md` are the source of t
 - `gofmt -l .` prints nothing
 - `go vet ./...`
 - `go test -race ./...`
-- `golangci-lint run ./...`
+- `golangci-lint run --max-same-issues 0 --max-issues-per-linter 0 ./...` (the defaults, 3 and 50, hide repeated issues)
 
 ## Commits
 
