@@ -43,8 +43,10 @@ A bug in the course's own code is worth fixing in the repo copy, with a note say
 
 ## Tooling
 
-- golangci-lint must be v2.15.0 or newer, built with Go 1.27. Older builds cannot read Go 1.27 export data: "export data version 5 is greater than maximum supported version 4". Use the system package, `/usr/bin/golangci-lint`.
-- gopls must also be built with Go 1.27, or the editor rejects newer syntax that the CLI compiles. Check with `go version $(which gopls)`.
+- Mason (Neovim) owns the Go dev tools: gopls, golangci-lint, gofumpt, goimports, dlv. The dot repo's zsh config puts Mason's bin first on `PATH`, so the gates run the same binaries as the editor. Do not `go install` or pacman-install a second copy; it drifts from the editor's copy.
+- golangci-lint must be v2.15.0 or newer. Older releases cannot read Go 1.27 export data: "export data version 5 is greater than maximum supported version 4". The reader is compiled into golangci-lint from `golang.org/x/tools`, so only a newer release fixes this, not a rebuild with a newer Go. Mason installs the upstream release binary.
+- gopls type-checks with the `go/types` of the Go that built it, so it must be built with Go 1.27 or newer, or the editor rejects syntax that the CLI compiles. Mason builds gopls with `go install`, using the local toolchain.
+- Check: `which gopls golangci-lint` (both in `~/.local/share/nvim/mason/bin`), `go version $(which gopls golangci-lint)`, `golangci-lint version`. In Neovim: `:lua print(vim.fn.exepath("gopls"))`.
 - `~/.golangci.yml` (dot repo) applies here, because this repo has no config of its own. It enables `fieldalignment` size reports.
 
 ## Progress
