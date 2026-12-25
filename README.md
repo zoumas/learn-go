@@ -16,7 +16,7 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 ## Progress
 
 - [x] 1. Variables
-- [ ] 2. Constants and Formatting
+- [x] 2. Constants and Formatting
 - [ ] 3. Conditionals
 - [ ] 4. Functions
 - [ ] 5. Structs
