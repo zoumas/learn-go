@@ -32,7 +32,7 @@
 
 Pace: review and commit every lesson on its own, including the basic chapters. Keep reviews of trivial lessons short.
 
-Style warnings that come from the course's starter or test code (for example staticcheck ST1023 on `var x T = v`, QF1003 on an `if`/`else if` chain) are not findings. Mention them once and leave them.
+Style warnings that come from the shape the course asks for (for example staticcheck S1021 on `var x int` then `x = 1`, ST1023 on `var x T = v`, QF1003 on an `if`/`else if` chain) are not findings. Silence each on its line with `//nolint:<linter> // <check>: <why the lesson wants it>`, so the lint gate stays green, and mention it in the notes.
 
 A bug in the course's own code is worth fixing in the repo copy, with a note saying why.
 
