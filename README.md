@@ -21,7 +21,7 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 4. Functions
 - [x] 5. Structs
 - [x] 6. Interfaces
-- [ ] 7. Errors
+- [x] 7. Errors
 - [ ] 8. Loops
 - [ ] 9. Slices
 - [ ] 10. Maps
