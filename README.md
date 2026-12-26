@@ -18,7 +18,7 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 1. Variables
 - [x] 2. Constants and Formatting
 - [x] 3. Conditionals
-- [ ] 4. Functions
+- [x] 4. Functions
 - [ ] 5. Structs
 - [ ] 6. Interfaces
 - [ ] 7. Errors
