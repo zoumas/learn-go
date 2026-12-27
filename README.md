@@ -23,7 +23,7 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 6. Interfaces
 - [x] 7. Errors
 - [x] 8. Loops
-- [ ] 9. Slices
+- [x] 9. Slices
 - [ ] 10. Maps
 - [ ] 11. Pointers
 - [ ] 12. Packages and Modules
