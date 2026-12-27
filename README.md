@@ -24,7 +24,7 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 7. Errors
 - [x] 8. Loops
 - [x] 9. Slices
-- [ ] 10. Maps
+- [x] 10. Maps
 - [ ] 11. Pointers
 - [ ] 12. Packages and Modules
 - [ ] 13. Channels
