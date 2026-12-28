@@ -51,7 +51,7 @@ A bug in the course's own code is worth fixing in the repo copy, with a note say
 
 ## Progress
 
-Chapters: 1-11 done. `git log --oneline` and `notes/chNN.md` are the source of truth.
+Chapters: 1-12 done. `git log --oneline` and `notes/chNN.md` are the source of truth.
 
 ## Tests
 
