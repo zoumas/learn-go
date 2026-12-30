@@ -32,3 +32,11 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 15. Generics
 - [x] 16. Enums
 - [x] 17. Quiz
+
+## Certificate
+
+Completed on 2026-12-30.
+
+<a href="https://www.boot.dev/certificates/1ef094e9-fda1-4b79-aadb-e6f75d562870">
+  <img src="https://api.boot.dev/v1/static/certificate/1ef094e9-fda1-4b79-aadb-e6f75d562870" alt="Boot.dev Learn Go certificate" width="450" />
+</a>
