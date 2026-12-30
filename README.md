@@ -31,4 +31,4 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 14. Mutexes
 - [x] 15. Generics
 - [x] 16. Enums
-- [ ] 17. Quiz
+- [x] 17. Quiz
