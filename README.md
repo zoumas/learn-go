@@ -28,7 +28,7 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 11. Pointers
 - [x] 12. Packages and Modules
 - [x] 13. Channels
-- [ ] 14. Mutexes
+- [x] 14. Mutexes
 - [ ] 15. Generics
 - [ ] 16. Enums
 - [ ] 17. Quiz
