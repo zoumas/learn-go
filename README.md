@@ -30,5 +30,5 @@ Run a lesson with `go run ./ch01/l01`. Run all tests with `go test ./...`.
 - [x] 13. Channels
 - [x] 14. Mutexes
 - [x] 15. Generics
-- [ ] 16. Enums
+- [x] 16. Enums
 - [ ] 17. Quiz
